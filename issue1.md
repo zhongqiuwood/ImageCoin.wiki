@@ -1,3 +1,20 @@
+# 问题描述
+* 矿池日志报告一旦出现下列日志系统爆块就开始卡顿
+```
+17:56:17: ERROR: rpc_do_call: 127.0.0.1:14250 503
+17:56:17: invalid json: <HTML><HEAD>
+<TITLE>503 Service Unavailable</TITLE>
+</HEAD><BODY>
+<H1>Service Unavailable</H1>
+</BODY></HTML>
+17:56:17: ImageCoin error getblocktemplate
+17:56:18: clients with no job
+17:56:38: setting overflow
+```
+* 怀疑是钱包图币分离代码导致
+
+
+# 日志分析
 ## x11.log
 x11.log 日志处理区块307858的时间区间为: 11:57:45 --- 12:03:35. 耗时6分钟才开始处理下一个区块307859
 ```
